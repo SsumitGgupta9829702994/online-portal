@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Online Job Portal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Online Job Portal</h1>
+    <nav>
+      <a onclick="showSection('home')">Home</a>
+      <a onclick="showSection('login')">Login</a>
+      <a onclick="showSection('signup')">Sign Up</a>
+      <a onclick="showSection('dashboard')">Dashboard</a>
+    </nav>
+  </header>
+
+  <!-- Home -->
+  <section id="home" class="active">
+    <div class="hero">
+      <h2>Find Your Dream Job</h2>
+      <p>Connect recruiters with talented candidates easily.</p>
+      <div>
+        <span class="btn" onclick="showSection('signup')">I’m a Candidate</span>
+        <span class="btn" onclick="showSection('signup')">I’m a Recruiter</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Login -->
+  <section id="login">
+    <div class="form-container">
+      <h2>Login</h2>
+      <form id="loginForm">
+        <input type="email" id="loginEmail" placeholder="Email" required>
+        <input type="password" id="loginPassword" placeholder="Password" required>
+        <select id="loginRole" required>
+          <option value="">Select Role</option>
+          <option value="candidate">Candidate</option>
+          <option value="recruiter">Recruiter</option>
+        </select>
+        <button type="submit">Login</button>
+      </form>
+      <p>Don’t have an account? <span class="btn" onclick="showSection('signup')">Sign Up</span></p>
+    </div>
+  </section>
+
+  <!-- Signup -->
+  <section id="signup">
+    <div class="form-container">
+      <h2>Sign Up</h2>
+      <form id="signupForm">
+        <input type="text" id="signupName" placeholder="Full Name" required>
+        <input type="email" id="signupEmail" placeholder="Email" required>
+        <input type="password" id="signupPassword" placeholder="Password" required>
+        <select id="signupRole" required>
+          <option value="">Select Role</option>
+          <option value="candidate">Candidate</option>
+          <option value="recruiter">Recruiter</option>
+        </select>
+        <button type="submit">Sign Up</button>
+      </form>
+      <p>Already have an account? <span class="btn" onclick="showSection('login')">Login</span></p>
+    </div>
+  </section>
+
+  <!-- Dashboard -->
+  <section id="dashboard">
+    <h2>Welcome to Dashboard</h2>
+    <div class="job-card">
+      <h4>Software Developer</h4>
+      <p>Skills: C++, MySQL</p>
+      <p>Location: Bangalore</p>
+      <button onclick="applyJob(1)">Apply Now</button>
+    </div>
+    <div class="job-card">
+      <h4>Frontend Developer</h4>
+      <p>Skills: HTML, CSS, JS</p>
+      <p>Location: Pune</p>
+      <button onclick="applyJob(2)">Apply Now</button>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Job Portal</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
